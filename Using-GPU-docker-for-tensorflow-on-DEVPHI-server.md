@@ -8,7 +8,7 @@ Next, the instructions for using the docker on the DEVPHI server.
 
 ## login the DEVPHI server
 
-`ssh -X your_ldap_user@devphi.ncc.unesp.br`
+`$ ssh -X your_ldap_user@devphi.ncc.unesp.br`
 
 ## Accessing your files in the Docker
 
@@ -34,4 +34,4 @@ After that, you can access the notebook using the browser:
 
 ## To exit the Docker:
 
-`exit`
+`$ exit`
