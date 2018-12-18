@@ -1,4 +1,4 @@
-## Instructions for using the docker on the DEVPHI server.
+## Instructions for using TF on the DEVPHI server.
 
 ## login the DEVPHI server
 
@@ -40,8 +40,10 @@ After that:
 
 ## Installing optimized version of tensorflow inside your container:
 
-`$ pip install /opt/tools/tensorflow_pkg/tensorflow-1.11.0-cp36-cp36m-linux_x86_64.whl --user`
-
+```
+$ pip install --upgrade pip --user
+$ pip install /opt/tools/tensorflow_pkg/tensorflow-1.11.0-cp36-cp36m-linux_x86_64.whl --user
+```
 
 ## Installing applications inside your container:
 
