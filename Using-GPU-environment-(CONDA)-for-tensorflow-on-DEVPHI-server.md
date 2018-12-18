@@ -2,7 +2,9 @@
 
 ## login the DEVPHI server
 
-`$ ssh -X your_ldap_user@devphi.ncc.unesp.br`
+```
+$ ssh -X your_ldap_user@devphi.ncc.unesp.br
+```
 
 ## Accessing/sharing your files
 
@@ -25,18 +27,24 @@ export LD_LIBRARY_PATH="$LD_LIBRARY_PATH:/usr/local/cuda/lib64"
 export LD_LIBRARY_PATH="$LD_LIBRARY_PATH:/usr/local/cuda/extras/CUPTI/lib64"
 export LD_LIBRARY_PATH="$LD_LIBRARY_PATH:/usr/lib/x86_64-linux-gnu"
 ```
+
 After that:
 
-`source ~/.bashrc`
+```
+source ~/.bashrc
+```
 
 ## Creating CONDA ENV:
 
-`$ conda create -n your_container_name`
+```
+$ conda create -n your_container_name
+```
 
 ## RUN your container:
 
-`$ source activate your_container_name`
-
+```
+$ source activate your_container_name
+```
 
 ## Installing optimized version of tensorflow inside your container:
 
@@ -47,17 +55,23 @@ $ pip install /opt/tools/tensorflow_pkg/tensorflow-1.11.0-cp36-cp36m-linux_x86_6
 
 ## Installing applications inside your container:
 
-`$ conda install application_name`
+```
+$ conda install application_name
+```
 
 Second option: 
 
-`$ pip install application_name`
+```
+$ pip install application_name
+```
 
 E.g.
 
-`$ conda install keras`
+```
+$ conda install keras
 
-`$ conda install jupyter notebook`
+$ conda install jupyter notebook
+```
 
 The jupyter will show the session token.
 
@@ -68,4 +82,6 @@ After that, you can access the notebook using the browser:
 
 ## To exit the container:
 
-`$ source deactivate`
+```
+$ source deactivate
+```
