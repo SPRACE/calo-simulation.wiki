@@ -32,3 +32,9 @@ set_session(sess)  # set this TensorFlow session as the default session for Kera
 
 Inserting this code, your application will only allocate the necessary memory in the GPUs.
 
+## for more information:
+[https://www.tensorflow.org/guide/using_gpu](https://www.tensorflow.org/guide/using_gpu)
+
+
+
+
