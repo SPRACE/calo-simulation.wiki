@@ -49,7 +49,6 @@ $ source activate your_env_name
 ## Installing optimized version of tensorflow inside your environment:
 
 ```
-$ pip install --upgrade pip --user
 $ pip install /opt/tools/tensorflow_pkg/tensorflow-1.11.0-cp36-cp36m-linux_x86_64.whl --user
 ```
 
@@ -76,7 +75,7 @@ $ conda install jupyter notebook
 ## Testing Tensorflow and Keras using ML application:
 
 ```
-curl -sSL https://github.com/SPRACE/calo-simulation/raw/master/python/mnist_mlp.py | python3
+$ curl -sSL https://github.com/SPRACE/calo-simulation/raw/master/python/mnist_mlp.py | python3
 ```
 **IMPORTANT:** Don't forget to install **keras** in your environment.
 
