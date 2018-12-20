@@ -27,7 +27,7 @@ config.gpu_options.allow_growth = True  # dynamically grow the memory used on th
 config.log_device_placement = True  # to log device placement (on which device the operation ran)
 
 sess = tf.Session(config=config)
-set_session(sess)  # set this TensorFlow session as the default session for Keras
+tf.keras.backend.set_session(sess)  # set this TensorFlow session as the default session for Keras
 ```
 
 Inserting this code, your application will only allocate the necessary memory in the GPUs.
