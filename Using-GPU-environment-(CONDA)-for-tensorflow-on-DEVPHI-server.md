@@ -73,12 +73,12 @@ $ conda install keras
 $ conda install jupyter notebook
 ```
 
-The jupyter will show the session token.
+## Testing Tensorflow and Keras using ML application:
 
-After that, you can access the notebook using the browser: 
-
-`http://devphi.ncc.unesp.br:8888/?token=your_session_token_here`
-
+```
+curl -sSL https://github.com/SPRACE/calo-simulation/raw/master/python/mnist_mlp.py | python3
+```
+**IMPORTANT:** Don't forget to install **keras** in your environment.
 
 ## To exit the environment:
 
