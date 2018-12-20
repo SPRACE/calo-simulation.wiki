@@ -1,9 +1,9 @@
-## Instructions for using TF on the DEVPHI server.
+## Instructions for using TF on the DEVTOP server.
 
-## login the DEVPHI server
+## login the DEVTOP server
 
 ```
-$ ssh -X your_ldap_user@devphi.ncc.unesp.br
+$ ssh -X your_ldap_user@devtop.ncc.unesp.br
 ```
 
 ## Accessing/sharing your files
